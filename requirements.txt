@@ -1,4 +1,0 @@
-python-telegram-bot[webhooks]
-openai
-python-dotenv
-google-generativeai
